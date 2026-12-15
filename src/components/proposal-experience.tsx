@@ -102,7 +102,7 @@ function KneelingProposalArt() {
         <circle cx="136" cy="397" r="6" fill="#F2C4CE" /><circle cx="156" cy="416" r="4" fill="#E7C99D" />
         <circle cx="633" cy="413" r="6" fill="#F2C4CE" /><circle cx="654" cy="394" r="4" fill="#E7C99D" />
       </g>
-      <!-- The girl, standing with one hand reaching toward the ring. -->
+      {/* The girl, standing with one hand reaching toward the ring. */}
       <path d="M561 270c-23 4-41 26-42 57-1 29 9 48 18 57l-25 111c36 16 93 16 130 0l-30-119c14-19 18-41 13-64-6-27-31-46-64-42Z" fill="url(#girlDress)" stroke="#F8E7E5" strokeWidth="3" />
       <path d="M537 280c-17-25-10-62 24-74 35-13 70 7 70 45 0 29-15 47-32 57l-8-35c-16-9-32-8-54 7Z" fill="#48354C" />
       <circle cx="570" cy="238" r="27" fill="#EBC0A9" />
@@ -113,7 +113,7 @@ function KneelingProposalArt() {
       <path d="M602 308c23 20 28 47 32 76" stroke="#EBC0A9" strokeWidth="13" strokeLinecap="round" fill="none" />
       <path d="M554 459c-8 19-17 35-24 52m73-51c7 18 17 35 24 52" stroke="#EBC0A9" strokeWidth="8" strokeLinecap="round" />
       <path d="M546 318c12 28 44 39 78 15" stroke="#FFF8F0" strokeWidth="2" opacity=".7" fill="none" />
-      <!-- The boy kneeling clearly on one knee, holding out the ring. -->
+      {/* The boy kneeling clearly on one knee, holding out the ring. */}
       <circle cx="329" cy="272" r="31" fill="#E7B89E" />
       <path d="M298 267c2-35 48-49 67-20l-2 19c-9-8-20-11-31-10-14 1-23 7-34 11Z" fill="#3C3445" />
       <path d="M302 273c7 8 15 11 27 10" stroke="#8A5962" strokeWidth="2.5" strokeLinecap="round" fill="none" />
@@ -128,7 +128,7 @@ function KneelingProposalArt() {
       <path d="M305 463c-17 12-31 18-48 17-15-1-26 4-30 13-2 6 4 11 13 11h88c15 0 22-10 17-19-7-13-24-18-40-22Z" fill="#252E42" />
       <path d="M378 474c10-3 21-3 29-1" stroke="#9CA8B5" strokeWidth="3" strokeLinecap="round" />
       <path d="M459 366c9-4 17-4 23 1" stroke="#E7B89E" strokeWidth="8" strokeLinecap="round" />
-      <!-- Open ring box and a tiny glowing ring. -->
+      {/* Open ring box and a tiny glowing ring. */}
       <path d="m473 349 23-3 15 12-23 5-15-14Z" fill="#B85F78" stroke="#F2C6CE" strokeWidth="2" />
       <path d="m473 349 2-13 22-5 14 15" fill="#F4C7CF" stroke="#F6DDE0" strokeWidth="2" />
       <circle cx="489" cy="341" r="6" fill="none" stroke="#F8E4A8" strokeWidth="3" />
