@@ -3,16 +3,16 @@ import type { ReactNode } from "react";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Just for You, Aaru ♡",
-  description: "A tiny little world, made with all of Rohan's love for Aaru.",
-  applicationName: "Just for You, Aaru",
+  title: "For Truchuu Baby ♡ | A Little Forever",
+  description: "A little world, made with love by Sandeep for Truchuu Baby.",
+  applicationName: "A Little Forever",
   robots: {
     index: false,
     follow: false
   },
   appleWebApp: {
     capable: true,
-    title: "For Aaru",
+    title: "For Truchuu",
     statusBarStyle: "default"
   }
 };
