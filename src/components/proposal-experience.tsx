@@ -400,7 +400,7 @@ export function ProposalExperience() {
           ))}
         </div>
         <div className="journey-signoff">
-          <span>and there's one more thing...</span>
+          <span>and there&apos;s one more thing...</span>
           <button type="button" onClick={() => scrollTo("memories")}>Keep going <span>↓</span></button>
         </div>
       </section>
@@ -458,7 +458,7 @@ export function ProposalExperience() {
           ))}
         </div>
         <div className="proposal-intro">
-          <span className="proposal-eyebrow">THE PART I'VE BEEN SAVING FOR LAST</span>
+          <span className="proposal-eyebrow">THE PART I&apos;VE BEEN SAVING FOR LAST</span>
           <h2 id="proposal-title">One question. <em>One heart.</em></h2>
           <p>Take a breath, my favourite human. This is from the heart.</p>
         </div>
@@ -538,7 +538,7 @@ export function ProposalExperience() {
             >
               <span className="answer-sparkle">☾</span>
               <h4>{proposalCopy.waitMessage}</h4>
-              <p>There's no rush, no pressure, and no wrong answer. Thank you for being honest with me.</p>
+              <p>There&apos;s no rush, no pressure, and no wrong answer. Thank you for being honest with me.</p>
               <button type="button" className="try-again-link" onClick={() => setAnswer(null)}>Back to the question <span>♡</span></button>
             </motion.div>
           ) : null}
@@ -577,7 +577,7 @@ export function ProposalExperience() {
                 <div className={"lightbox-art art-" + activeMemory.artwork}>
                   <span className="lightbox-heart">♡</span>
                   <span className="lightbox-label">YOUR PHOTO GOES HERE</span>
-                  <span className="lightbox-note">A real memory, when you're ready.</span>
+                  <span className="lightbox-note">A real memory, when you&apos;re ready.</span>
                 </div>
               )}
               <h3>{activeMemory.caption}</h3>
