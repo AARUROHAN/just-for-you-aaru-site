@@ -249,8 +249,10 @@ a { color: inherit; }
   .proposal-header { width: calc(100% - 24px); height: 66px; }
   .brand-mark > span:last-child { display: none; }
   .brand-heart { width: 32px; height: 32px; }
-  .proposal-nav { padding: 3px; gap: 0; }
-  .proposal-nav a { padding: 8px 8px; font-size: 9px; }
+  .proposal-header { gap: 7px; }
+  .proposal-nav { flex: 1 1 auto; min-width: 0; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; padding: 3px; gap: 0; }
+  .proposal-nav::-webkit-scrollbar { display: none; }
+  .proposal-nav a { flex: 0 0 auto; padding: 8px 8px; font-size: 9px; }
   .music-toggle { min-height: 33px; gap: 6px; padding: 0 9px; font-size: 9px; }
   .section-anchor { scroll-margin-top: 72px; }
   .hero-stage { min-height: 770px; min-height: max(760px,calc(100svh - 66px)); padding: 76px 18px 80px; }
