@@ -296,7 +296,7 @@ export function LoveLetterExperience() {
             goTo("letter");
           }}
         >
-          <span>there's a little letter waiting</span>
+          <span>there&apos;s a little letter waiting</span>
           <span className="scroll-cue-arrow" aria-hidden="true">↓</span>
         </a>
       </section>
@@ -305,7 +305,7 @@ export function LoveLetterExperience() {
         <div className="section-heading">
           <span className="section-kicker">SECTION 02 · A NOTE FROM THE HEART</span>
           <h2 id="letter-title">A letter from Rohan</h2>
-          <p>Some things are just better when they're written down.</p>
+          <p>Some things are just better when they&apos;re written down.</p>
         </div>
 
         <motion.article
