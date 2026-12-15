@@ -1,5 +1,5 @@
-import { LoveLetterExperience } from "@/components/love-letter-experience";
+import { ProposalExperience } from "@/components/proposal-experience";
 
 export default function Home() {
-  return <LoveLetterExperience />;
+  return <ProposalExperience />;
 }
