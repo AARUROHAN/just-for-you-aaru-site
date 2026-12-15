@@ -91,6 +91,7 @@ function Envelope({ isOpen }: { isOpen: boolean }) {
       aria-label={isOpen ? "An opened envelope" : "A sealed envelope with a heart"}
       role="img"
     >
+      <div className="envelope-aura" aria-hidden="true" />
       <div className="envelope-shadow" />
       <div className="envelope">
         <div className="envelope-back" />
@@ -98,12 +99,21 @@ function Envelope({ isOpen }: { isOpen: boolean }) {
           <span className="note-kicker">A little note</span>
           <span className="note-name">for Aaru</span>
           <TinyHeart className="note-heart" />
+          <span className="note-handwritten">sealed with a kiss</span>
         </div>
         <div className="envelope-front" />
         <div className="envelope-flap" />
         <div className="envelope-seal">
           <TinyHeart />
+          <span className="seal-glint" aria-hidden="true">✧</span>
         </div>
+      </div>
+      <div className="envelope-particles" aria-hidden="true">
+        {Array.from({ length: 8 }, (_, index) => (
+          <span className={`envelope-particle particle-${index + 1}`} key={index}>
+            {index % 3 === 0 ? "✦" : "·"}
+          </span>
+        ))}
       </div>
       <span className="envelope-glimmer glimmer-left">✧</span>
       <span className="envelope-glimmer glimmer-right">✦</span>
@@ -135,29 +145,30 @@ function HugBurst({ count }: { count: number }) {
           exit={{ opacity: 0 }}
           aria-hidden="true"
         >
-          {Array.from({ length: 15 }, (_, index) => {
-            const spread = (index - 7) * 17;
-            const lift = 104 + ((index * 29) % 84);
+          {Array.from({ length: 23 }, (_, index) => {
+            const spread = (index - 11) * 14;
+            const lift = 118 + ((index * 31) % 104);
+            const drift = ((index % 3) - 1) * 22;
             return (
               <motion.span
-                className="burst-heart"
+                className={`burst-heart burst-tone-${index % 4}${index % 5 === 0 ? " burst-sparkle" : ""}`}
                 key={`${count}-${index}`}
                 style={{ left: `calc(50% + ${spread}px)` }}
-                initial={{ y: 8, x: 0, opacity: 0, scale: 0.5, rotate: -10 }}
+                initial={{ y: 10, x: 0, opacity: 0, scale: 0.35, rotate: -18 }}
                 animate={{
                   y: -lift,
-                  x: spread * 0.24,
-                  opacity: [0, 1, 1, 0],
-                  scale: [0.55, 1.08, 0.9],
-                  rotate: index % 2 === 0 ? 18 : -18
+                  x: spread * 0.18 + drift,
+                  opacity: [0, 1, 0.92, 0],
+                  scale: [0.35, 1.12, 0.82],
+                  rotate: index % 2 === 0 ? 24 : -24
                 }}
                 transition={{
-                  duration: 1.65 + (index % 4) * 0.12,
-                  ease: "easeOut",
-                  delay: (index % 5) * 0.035
+                  duration: 1.8 + (index % 5) * 0.13,
+                  ease: [0.18, 0.78, 0.25, 1],
+                  delay: (index % 7) * 0.045
                 }}
               >
-                {index % 4 === 0 ? "✦" : "♥"}
+                {index % 5 === 0 ? "✧" : index % 3 === 0 ? "♡" : "♥"}
               </motion.span>
             );
           })}
@@ -351,18 +362,26 @@ export function LoveLetterExperience() {
       >
         <div className="birthday-orb orb-one" aria-hidden="true" />
         <div className="birthday-orb orb-two" aria-hidden="true" />
+        <div className="birthday-halo" aria-hidden="true" />
+        <div className="birthday-heart-drift" aria-hidden="true">
+          {Array.from({ length: 7 }, (_, index) => (
+            <span className={`drift-heart drift-heart-${index + 1}`} key={index}>
+              {index % 2 === 0 ? "♡" : "✧"}
+            </span>
+          ))}
+        </div>
         <div className="birthday-sparkle sparkle-one" aria-hidden="true">✦</div>
         <div className="birthday-sparkle sparkle-two" aria-hidden="true">✧</div>
         <div className="birthday-sparkle sparkle-three" aria-hidden="true">·</div>
         <div className="birthday-confetti" aria-hidden="true">
-          {Array.from({ length: 14 }, (_, index) => (
+          {Array.from({ length: 22 }, (_, index) => (
             <span
-              className={`confetti-piece confetti-tone-${index % 4}`}
+              className={`confetti-piece confetti-tone-${index % 4} confetti-size-${index % 3}`}
               key={`confetti-${index}`}
               style={{
-                left: `${5 + ((index * 29) % 90)}%`,
-                animationDelay: `${(index % 6) * 0.72}s`,
-                animationDuration: `${7 + (index % 4)}s`
+                left: `${4 + ((index * 29) % 92)}%`,
+                animationDelay: `${(index % 8) * 0.58}s`,
+                animationDuration: `${7.5 + (index % 5) * 0.8}s`
               }}
             />
           ))}
@@ -377,6 +396,7 @@ export function LoveLetterExperience() {
         >
           <div className="birthday-flower flower-left"><FlowerDoodle /></div>
           <div className="birthday-flower flower-right"><FlowerDoodle /></div>
+          <div className="birthday-top-spark" aria-hidden="true">✦</div>
 
           <span className="birthday-kicker">THE DAY MY FAVOURITE HUMAN ARRIVED</span>
           <div className="birthday-date-pill">
